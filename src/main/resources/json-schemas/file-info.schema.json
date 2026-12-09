@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "FileInfoToolInput",
+  "description": "Parâmetros de entrada para obter informações detalhadas de um arquivo.",
+  "type": "object",
+  "properties": {
+    "filePath": {
+      "type": "string",
+      "description": "Caminho do arquivo (relativo ao diretório autorizado ou absoluto dentro dele)."
+    }
+  },
+  "required": ["filePath"],
+  "additionalProperties": false
+}

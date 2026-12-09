@@ -17,6 +17,9 @@ public final class McpConsts {
    public static final String FST_ATTR_RECURSIVE = "recursive";
    public static final String FST_ATTR_MAX_RES   = "max_results";
    // MSWordParagraphCounterTool
+   // Constantes da ferramenta FileInfoTool (Informações de Arquivo)
+   public static final String FIT_TOOL_NAME      = "file_info";
+   public static final String FIT_ATTR_FILE_PATH = "filePath";
    public static final String WPC_TOOL_NAME       = "contar_paragrafos_msword";
    public static final String WPC_ATTR_INPUT_FILE = "input_file";
    // MSWordWordCounterTool
