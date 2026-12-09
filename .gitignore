@@ -1,0 +1,11 @@
+﻿# Maven
+target/
+dependency-reduced-pom.xml
+
+# Variáveis de ambiente locais
+.env
+
+# Logs e arquivos temporários
+*.log
+.DS_Store
+Thumbs.db
